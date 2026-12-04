@@ -79,4 +79,4 @@ def es_palindrom(text):
     text_esc=text.lower()
     return text_esc==text_esc[::-1]
 print(es_palindrom("radar"))
-print(es_palindrom)
+print(es_palindrom("Pau"))
