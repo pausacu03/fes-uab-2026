@@ -14,8 +14,8 @@ saludar_a("Pau", "Bon dia")
 # Exercici 2: Parell o senar
 # Crea una funció es_parell(numero) que retorni True si el número és parell i False si no ho és.
 
-def es_parell(numero):
-    return numero%2==0
+def es_parell(numero2):
+    return numero2%2==0
 print(es_parell(2))
 print(es_parell(3))
 
@@ -36,8 +36,8 @@ print(mitjana([10,20,30,40,50]))
 
 def sumar_tot(*args):
     suma=0
-    for numero in args:
-        suma+=numero
+    for numero4 in args:
+        suma+=numero4
     return suma
 print(sumar_tot(1,2))
 print(sumar_tot(1,2,3,4,5))
@@ -47,9 +47,17 @@ print(sumar_tot(1,2,3,4,5,6,7,8,9,10))
 # Crea una funció taula_multiplicar(numero, limit=10) que imprimeixi la taula de multiplicar
 # del número fins al límit indicat, fent servir range().
 
+def taula_multiplicar(numero5, limit=10):
+    for i in range(1, limit+1):
+        print(f"{numero5} x {i} = {numero5*i}")
+
 # Exercici 6: Informació amb **kwargs
 # Crea una funció mostrar_perfil(**kwargs) que imprimeixi cada parella clau: valor.
 # Crida-la amb les dades d'un estudiant (nom, edat, grau).
+
+def mostrar_perfil(**kwargs):
+    for clau,valor in kwargs.items():
+        print(f"{clau}: {valor}")
 
 # Exercici 7: Reconvertir exercicis anteriors
 # Torna a l'exercici del factorial (while) i del màxim d'una llista (for)
@@ -66,3 +74,9 @@ print(sumar_tot(1,2,3,4,5,6,7,8,9,10))
 # Exercici 10: Palíndrom
 # Crea una funció es_palindrom(text) que retorni True si una paraula es llegeix igual d'esquerra a dreta
 # que de dreta a esquerra (ignorant majúscules i minúscules), i False en cas contrari.
+
+def es_palindrom(text):
+    text_esc=text.lower()
+    return text_esc==text_esc[::-1]
+print(es_palindrom("radar"))
+print(es_palindrom)
