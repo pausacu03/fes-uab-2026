@@ -67,6 +67,15 @@ def mostrar_perfil(**kwargs):
 # Crea una funció comptar_vocals(text) que rebi una cadena de text i retorni quantes vocals
 # (a, e, i, o, u) conté. Ha de funcionar tant amb majúscules com amb minúscules.
 
+def comptar_vocals(text):
+    vocals="aeiouàáèéìíòóùúäëïöü"
+    counter=0
+    for lletra in text.lower():
+        if lletra in vocals:
+            counter+=1
+    return counter
+print(f"La cadena 'Bon dia Pau' té {comptar_vocals('Bon dia Pau')}")
+
 # Exercici 9: Retorn múltiple (mínim i màxim)
 # Crea una funció minim_i_maxim(numeros) que rebi una llista de números i retorni tant el valor
 # mínim com el valor màxim alhora. Desempaqueta el resultat en dues variables.
